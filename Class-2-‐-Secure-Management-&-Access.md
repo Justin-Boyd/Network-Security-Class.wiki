@@ -23,10 +23,10 @@
 ## What Does AAA Do?
 
 * AAA is a model that describes how to:
-* * Authenticate user accounts
-* * Control access to resources
-* * Audit network activity
-* * Ensure policy compliance
+  * Authenticate user accounts
+  * Control access to resources
+  * Audit network activity
+  * Ensure policy compliance
 * The service is provided by dedicated servers and standard protocols, such as RADIUS and TACACS+.
 
 ## AAA Components
@@ -38,26 +38,26 @@
 ## Local vs Remote Authentication
 
 * Local
-* * Manages each device individually
-* * Secures each device individually
-* * Configures users on each device individually 
+  * Manages each device individually
+  * Secures each device individually
+  * Configures users on each device individually 
 
 * Remote
-* * Central management
-* * Central security
-* * Central user configuration
+  * Central management
+  * Central security
+  * Central user configuration
 
 # RADIUS & TACACS+
 
 ## AAA Protocols
 
 * RADIUS - Remote Authentication Dial-In User Service
-* * Developed as an open standard by IETF
+  * Developed as an open standard by IETF
 
 * TACACS+ - Terminal Access Controller, Access Control System Plus
-* * Developed by Cisco
-* * Cisco’s latest AAA protocol version
-* * Supported by many vendors
+  * Developed by Cisco
+  * Cisco’s latest AAA protocol version
+  * Supported by many vendors
 
 * There are older versions of TACACS protocols: TACACS (1984) and XTACACS (1990)
 
@@ -83,22 +83,22 @@
 ## Radius vs TACACS+
 
 * TACACS+
-* * Uses TCP
-* * AAA functions are independent
-* * Encrypts the entire packet
-* * Supports command authorization
-* * Supports accounting
-* * Supported by Cisco and other vendors
-* * Commands are logged
+  * Uses TCP
+  * AAA functions are independent
+  * Encrypts the entire packet
+  * Supports command authorization
+  * Supports accounting
+  * Supported by Cisco and other vendors
+  * Commands are logged
 
 * RADIUS
-* * Uses UDP
-* * Authentication and authorization are combined
-* * Encrypts only the password in the packet
-* * Doesn’t support command authorization
-* * Supports more accounting details
-* * Open standard
-* * Commands are not logged
+  * Uses UDP
+  * Authentication and authorization are combined
+  * Encrypts only the password in the packet
+  * Doesn’t support command authorization
+  * Supports more accounting details
+  * Open standard
+  * Commands are not logged
 
 ## AAA Configuration Example
 
@@ -118,10 +118,10 @@
 ## 802.1X Overview
 
 * Access Control
-* * Offers unmatched secure, identity-based access control at network endpoints
+  * Offers unmatched secure, identity-based access control at network endpoints
 
 * Network Security
-* * Ensures secure networks with minimal impact on end users and infrastructure
+  * Ensures secure networks with minimal impact on end users and infrastructure
 
 * Provides flexibility and an intelligent method of operation
 * A modern way to secure solutions against network endpoint vulnerabilities
@@ -158,29 +158,29 @@
 ## 802.1X & EAP
 
 * EAP
-* * EAP is used in almost every internet protocol authentication process.
+  * EAP is used in almost every internet protocol authentication process.
 
 * 802.1X
-* * 802.1X encapsulates data and parameters in EAP packets.
+  * 802.1X encapsulates data and parameters in EAP packets.
 
 * The EAP type, in this case, is EAP over LAN (EAPOL).
 
 ## 802.1X Process
 
 * Step 1
-* * Authenticator sends an EAP request/ identity to supplicant.
+  * Authenticator sends an EAP request/ identity to supplicant.
 
 * Step 2
-* * Supplicant sends an EAP response/identity to the server via authenticator.
+  * Supplicant sends an EAP response/identity to the server via authenticator.
 
 * Step 3
-* * Server sends a challenge back to the supplicant via the authenticator (EAPOL).
+  * Server sends a challenge back to the supplicant via the authenticator (EAPOL).
 
 * Step 4
-* * Supplicant responds to the server challenge via the authenticator
+  * Supplicant responds to the server challenge via the authenticator
 
 * Step 5
-* * The server allows or blocks the supplicant.
+  * The server allows or blocks the supplicant.
 
 
 ## dot1x Configuration Example
