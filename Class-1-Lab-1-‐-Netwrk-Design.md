@@ -1,0 +1,1 @@
+![Network Design](https://github.com/Justin-Boyd/Microsoft-Security-Class/blob/main/Network%20Design.jpg)
