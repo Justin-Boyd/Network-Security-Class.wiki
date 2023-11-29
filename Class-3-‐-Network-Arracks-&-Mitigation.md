@@ -145,9 +145,11 @@ S1(config-if)#switchport mode access
 S1(config-if)#switchport access vlan 10
 S1(config-if)#switchport nonegotiate
 S1(config-if)#exit
+
 S1(config)#interface gigabitethernet 0/1
 S1(config-if)#switchport mode trunk
 S1(config-if)#exit
+
 S2(config)#interface gigabitethernet 0/1
 S2(config-if)#switchport mode trunk
 S2(config-if)#exit
@@ -181,6 +183,7 @@ The example shows how the native VLAN is configured.
 S1(config)#interface gigabitEthernet 0/0
 S1(config-if)#switchport trunk native vlan 100
 S1(config-if)#exit
+
 S2(config)#interface gigabitEthernet 0/1
 S2(config-if)#switchport trunk native vlan 100
 S2(config-if)#exit
@@ -247,7 +250,9 @@ R1(config)#interface gigabitEthernet 0/0
 R1(config-if)#ip ospf message-digest-key 1 md5 Pineapple16
 R1(config-if)#ip ospf authentication message-digest
 R1(config-if)#exit
+
 // In Packet Tracer you would write:
+
 R2(config)#interface gigabitEthernet 0/1
 R2(config-if)#ip ospf authentication-key Pineapple16
 R2(config-if)#ip ospf authentication message-digest
@@ -266,6 +271,7 @@ R1(config-keychain-key)#key-string Apple272
 R1(config-if)#exit
 R1(config)#interface gigabitEthernet 0/0
 R1(config-if)#ip ospf authentication key-chain R1_OSPF
+
 R2(config)#key chain R2_OSPF
 R2(config-keychain)#key 1
 R2(config-keychain-key)#cryptographic-algorithm hmac-sha-256
@@ -313,10 +319,14 @@ R2(config-if)#ip ospf authentication key-chain R2_OSPF
 
 ```
 R1(config)#ntp authenticate
+
 #Define NTP key-id and password
+
 R1(config)#ntp authentication-key 1 md5 Zebra
 R1(config)#ntp trusted-key 1
+
 #Define trusted server
+
 R1(config)#ntp server 10.0.0.250 key 1
 ```
 
@@ -350,10 +360,12 @@ R1(config)#ntp server 10.0.0.250 key 1
 
 ```
 #Enable the feature
+
 S1(config)#ip dhcp snooping
 S1(config)#ip dhcp snooping vlan 1
-#Limit the number of DHCP requests that can pass the uplink interface to
-the server
+
+#Limit the number of DHCP requests that can pass the uplink interface to the server
+
 S1(config)#interface GigabitEthtnet 0/1
 S1(config-if)#ip dhcp snooping trust
 S1(config-if)#ip dhcp snooping limit rate 5
