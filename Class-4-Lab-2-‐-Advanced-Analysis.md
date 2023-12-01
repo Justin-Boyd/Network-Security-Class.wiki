@@ -12,14 +12,14 @@
 
 ## Step 3
 
-* Open a browser on your Windows 10 VM and navigate to an HTTP site, such as [pdf995.com](pdf995.com)
+* Open a browser on your Windows 10 VM and navigate to an HTTP site, such as [pdf995.com](http://www.pdf995.com)
 You should see only traffic belonging to your VM and part of the HTTP traffic.
 
 # Task 2: Packet Capture
 
 ## Step 1
 
-* In your Windows 10 VM, start Wireshark and configure it to capture traffic. Then browse to [pdf995.com](pdf995.com)
+* In your Windows 10 VM, start Wireshark and configure it to capture traffic. Then browse to [pdf995.com](http://www.pdf995.com)
 
 ## Step 2
 
