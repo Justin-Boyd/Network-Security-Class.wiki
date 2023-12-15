@@ -89,7 +89,7 @@
 
 ## Step 5
 
-* Open the terminal in the Kali Linux machine and execute the command **python -m SimpleHTTPServer 5555** to open an HTTP server.
+* Open the terminal in the Kali Linux machine and execute the command **python -m SimpleHTTPServer 5555**(Python 2) or **python3 -m http.server 5555**(Python 3) to open an HTTP server.
 
 ## Step 6
 
